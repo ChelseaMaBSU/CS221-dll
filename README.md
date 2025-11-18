@@ -7,9 +7,7 @@
 
 OVERVIEW:
 
- Concisely explain what the program does. If this exceeds a couple
- of sentences, you're going too far. The details go in other
- sections.
+ The provided files implements a double-linked list data structure that supports the IndexedUnsortedList interface. This includes a fully functional ListIterator that allows modifaction and insertion operations in both forward and backward directions in lists.
 
 
 INCLUDED FILES:
@@ -23,25 +21,9 @@ INCLUDED FILES:
 
 COMPILING AND RUNNING:
 
- Give the command for compiling the program, the command
- for running the program, and any usage instructions the
- user needs.
- 
- These are command-line instructions for a system like onyx.
- They have nothing to do with Eclipse or any other IDE. They
- must be specific - assume the user has Java installed, but
- has no idea how to compile or run a Java program from the
- command-line.
- 
- e.g.
- From the directory containing all source files, compile the
- driver class (and all dependencies) with the command:
- $ javac Class1.java
+ From the directory contianing the source files, first compile the test driver class and all dependencies with the command: $javac ListTester.java. Then, run the compiled test suite with the command: $ java ListTester. 
 
- Run the compiled class file with the command:
- $ java Class1
-
- Console output will give the results after the program finishes.
+ The console output will display test results that include which have passed and which have failed for each scenario that was tested. 
 
 
 PROGRAM DESIGN AND IMPORTANT CONCEPTS:
@@ -86,8 +68,7 @@ DISCUSSION:
  
 EXTRA CREDIT:
 
- If the project had opportunities for extra credit that you attempted,
- be sure to call it out so the grader does not overlook it.
+ No extra credit opportunities were attempted for this project.
 
 
 ----------------------------------------------------------------------------
