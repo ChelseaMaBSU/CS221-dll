@@ -9,7 +9,7 @@ import java.util.NoSuchElementException;
  * fully-functional ListIterator in addition to basic iterator.
  *
  * @param <T> type of elements stored in list
- * @author Chelsea Ma
+ * @author Chelsea Ma & CS221-002
  *
  */
 public class IUDoubleLinkedList<T> implements IndexedUnsortedList<T> {
