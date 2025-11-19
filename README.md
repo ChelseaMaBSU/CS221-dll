@@ -58,14 +58,6 @@ TESTING:
 
 
 DISCUSSION:
- 
- Discuss the issues you encountered during programming (development)
- and testing. What problems did you have? What did you have to research
- and learn on your own? What kinds of errors did you get? How did you 
- fix them?
- 
- What parts of the project did you find challenging? Is there anything
- that finally "clicked" for you in the process of working on this project?
 
  The most challenging aspect of this project was implementing the methods correctly and the many tests in the ListTester class. Because of the immense amount of scenarios in ListTester, I found it difficult to keep track of what was added and where tests were supposed to be implemented to keep the code neat and organized. The ListIterator required more careful tracking of which direction the iterator was moving. I struggled with maintaining correct positioning in regards to nextNode and after a previous() call.
 
